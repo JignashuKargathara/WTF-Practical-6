@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Information Dashboard</title>
+    <link rel="stylesheet" href="6_sp1.css">
+</head>
+<body>
+
+    <header>
+        <h1>Weather Dashboard</h1>
+        <p>Check Current Weather Information</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Search City</h2>
+
+        <input type="text" id="city" placeholder="Enter city name">
+
+        <button onclick="getWeather()">Get Weather</button>
+
+        <button onclick="saveCity()">Save City</button>
+
+        <p id="message"></p>
+
+        <div id="weather">
+            <h2>Weather Details</h2>
+            <p>City: <span id="cityName">-</span></p>
+            <p>Temperature: <span id="temperature">-</span></p>
+            <p>Humidity: <span id="humidity">-</span></p>
+            <p>Wind Speed: <span id="wind">-</span></p>
+            <p>Condition: <span id="condition">-</span></p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Weather Dashboard</p>
+    </footer>
+
+    <script src="6_sp1.js"></script>
+
+</body>
+</html>

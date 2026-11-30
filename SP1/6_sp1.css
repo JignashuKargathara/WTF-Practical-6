@@ -1,0 +1,79 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf4ff;
+    margin: 0;
+    text-align: center;
+    color: #333;
+}
+
+header {
+    background-color: #1976d2;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 80%;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #aaa;
+}
+
+input {
+    padding: 10px;
+    width: 80%;
+    margin: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #1976d2;
+    color: white;
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d47a1;
+}
+
+#weather {
+    background-color: #e3f2fd;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+#weather h2 {
+    text-align: center;
+}
+
+#message {
+    color: #1976d2;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 12px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 85%;
+    }
+
+    input {
+        width: 90%;
+        box-sizing: border-box;
+    }
+}

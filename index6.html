@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+
+    <header>
+        <h1>WanderGo Travels</h1>
+        <p>Explore the World, Create Memories!</p>
+    </header>
+
+    <div class="offer">
+        <h3 id="offerMessage">Special Offer: Get 20% OFF on your first trip!</h3>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#packages">Tour Packages</a>
+        <a href="#preferences">Preferences</a>
+    </nav>
+
+    <section class="welcome">
+        <h2>Discover Your Next Destination</h2>
+        <p>Find exciting destinations and affordable tour packages.</p>
+        <button onclick="loadPackages()">Explore Packages</button>
+    </section>
+
+    <section id="packages">
+        <h2>Available Tour Packages</h2>
+
+        <p id="loading">Click Explore Packages to view destinations.</p>
+
+        <div id="packageList" class="package-container"></div>
+    </section>
+
+    <section id="preferences">
+        <h2>Your Preferences</h2>
+
+        <label>Select Destination:</label>
+        <select id="destination">
+            <option value="">Choose Destination</option>
+            <option value="Goa">Goa</option>
+            <option value="Manali">Manali</option>
+            <option value="Jaipur">Jaipur</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="savePreferences()">Save Preferences</button>
+
+        <button onclick="changeTheme()">Change Theme</button>
+
+        <p id="savedMessage"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 WanderGo Travels Pvt. Ltd.</p>
+    </footer>
+
+    <script src="script6.js"></script>
+</body>
+</html>

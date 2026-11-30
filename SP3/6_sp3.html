@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="6_sp3.css">
+</head>
+<body>
+
+    <header>
+        <h1>Movie Explorer</h1>
+        <p>Discover Your Favourite Movies</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Search Movies</h2>
+
+        <input type="text" id="movieName"
+        placeholder="Enter movie name">
+
+        <br><br>
+
+        <label>Select Genre:</label>
+
+        <select id="genre">
+            <option value="All">All Genres</option>
+            <option value="Action & Adventure">Action & Adventure</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Drama">Drama</option>
+            <option value="Horror">Horror</option>
+            <option value="Romance">Romance</option>
+            <option value="Sci-Fi & Fantasy">Sci-Fi & Fantasy</option>
+            <option value="Thriller">Thriller</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="searchMovies()">Search Movies</button>
+
+        <button onclick="saveGenre()">Save Genre</button>
+
+        <p id="message"></p>
+
+        <div id="movieList" class="movie-container"></div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Movie Explorer</p>
+    </footer>
+
+    <script src="6_sp3.js"></script>
+
+</body>
+</html>
